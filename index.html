@@ -10,13 +10,13 @@
       --primary-light: #e6f4ef;
       --primary-dark: #124c3a;
       --accent: #e07a5f;
-      --bg: #f6faf8;
+      --bg: #f5f9f7;
       --card: #ffffff;
-      --text: #1f2d28;
-      --muted: #5a6d66;
+      --text: #1c2b26;
+      --muted: #586c65;
       --border: #dce8e3;
       --radius: 16px;
-      --shadow: 0 6px 20px rgba(27, 107, 82, 0.08);
+      --shadow: 0 6px 20px rgba(27, 107, 82, 0.07);
     }
 
     * {
@@ -33,36 +33,32 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
-      padding-bottom: 40px;
+      line-height: 1.55;
+      padding-bottom: 48px;
     }
 
     /* =========================================================
-       THANH ĐIỀU HƯỚNG ĐẦU TRANG (STICKY TOP NAVBAR)
+       THANH ĐIỀU HƯỚNG ĐẦU TRANG
        ========================================================= */
     .top-nav {
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      box-shadow: 0 4px 16px rgba(27, 107, 82, 0.06);
+      box-shadow: 0 3px 14px rgba(27, 107, 82, 0.06);
     }
 
     .top-nav-inner {
       max-width: 720px;
       margin: 0 auto;
-      padding: 10px 16px 8px;
-    }
-
-    .nav-top-row {
+      padding: 10px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 8px;
     }
 
     .nav-brand {
@@ -73,13 +69,12 @@
       color: var(--primary-dark);
       font-weight: 800;
       font-size: 15px;
-      letter-spacing: -0.2px;
     }
 
     .nav-brand-sub {
       font-size: 11.5px;
       font-weight: 600;
-      color: var(--muted);
+      color: var(--primary-dark);
       background: var(--primary-light);
       padding: 2px 8px;
       border-radius: 999px;
@@ -95,118 +90,66 @@
       text-decoration: none;
       font-size: 12px;
       font-weight: 700;
-      padding: 5px 10px;
+      padding: 5px 11px;
       border-radius: 999px;
       white-space: nowrap;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-
-    .nav-sos-btn:active {
-      transform: scale(0.96);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 5px;
-      overflow-x: auto;
-      scrollbar-width: none; /* Firefox */
-      -ms-overflow-style: none; /* IE/Edge */
-      padding-bottom: 2px;
-    }
-
-    .nav-links::-webkit-scrollbar {
-      display: none; /* Chrome/Safari */
-    }
-
-    .nav-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      text-decoration: none;
-      font-size: 12.4px;
-      font-weight: 600;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: all 0.2s ease;
-    }
-
-    .nav-pill:hover {
-      background: var(--primary-light);
-      border-color: #b8dfd0;
-      color: var(--primary-dark);
-    }
-
-    .nav-pill.active {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #ffffff;
-      box-shadow: 0 2px 8px rgba(27, 107, 82, 0.22);
     }
 
     .container {
       max-width: 720px;
       margin: 0 auto;
-      padding: 16px;
+      padding: 14px 16px 0;
     }
 
-    /* Hero Banner */
+    /* =========================================================
+       TẦNG 1: HERO GỌN GÀNG & KẾT NỐI NHANH
+       ========================================================= */
     .hero {
       background: linear-gradient(135deg, var(--primary) 0%, #2a8c6c 100%);
       color: #ffffff;
-      border-radius: 22px;
-      padding: 28px 18px;
+      border-radius: 20px;
+      padding: 22px 18px;
       text-align: center;
-      box-shadow: 0 10px 28px rgba(27, 107, 82, 0.22);
-      margin-bottom: 20px;
-      scroll-margin-top: 95px;
+      box-shadow: 0 10px 26px rgba(27, 107, 82, 0.2);
+      margin-bottom: 14px;
     }
 
     .badge {
       display: inline-block;
       background: rgba(255, 255, 255, 0.18);
-      padding: 5px 14px;
+      padding: 4px 12px;
       border-radius: 999px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      letter-spacing: 0.4px;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
     }
 
     .hero h1 {
-      font-size: 26px;
+      font-size: 24px;
       line-height: 1.25;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .hero p {
       font-size: 14px;
       opacity: 0.95;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
       white-space: nowrap;
     }
 
-    @media (max-width: 620px) {
+    @media (max-width: 640px) {
       .hero p {
         white-space: normal;
-        font-size: 14.5px;
       }
     }
 
-    .trust-box {
+    .trust-strip {
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.26);
       border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 13.5px;
-      margin-bottom: 20px;
+      padding: 9px 12px;
+      font-size: 12.8px;
+      margin-bottom: 14px;
       text-align: left;
     }
 
@@ -216,53 +159,37 @@
       background: #ffffff;
       color: var(--primary-dark);
       font-weight: 700;
-      font-size: 16px;
+      font-size: 15px;
       text-decoration: none;
-      padding: 14px 20px;
-      border-radius: 14px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-      transition: transform 0.15s ease, background 0.15s ease;
+      padding: 12px 18px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.15s ease;
     }
 
     .btn-primary:active {
       transform: scale(0.98);
     }
 
-    /* Section & Cards */
-    .section-title {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin: 24px 0 12px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      scroll-margin-top: 96px;
-    }
-
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px;
+      padding: 16px;
       margin-bottom: 14px;
       box-shadow: var(--shadow);
     }
 
-    #radio-cham {
-      scroll-margin-top: 96px;
-    }
-
     .card h3 {
-      font-size: 16px;
-      margin-bottom: 6px;
+      font-size: 15.5px;
+      margin-bottom: 5px;
       color: var(--text);
     }
 
     .card p {
-      font-size: 14px;
+      font-size: 13.8px;
       color: var(--muted);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .status-pill {
@@ -271,26 +198,25 @@
       gap: 6px;
       background: #e9f7ef;
       color: #15603e;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       border: 1px solid #c6ebd6;
     }
 
     .status-dot {
-      width: 8px;
-      height: 8px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: #1ea866;
-      display: inline-block;
     }
 
     .btn-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 9px;
     }
 
     @media (max-width: 480px) {
@@ -303,16 +229,16 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 12px 14px;
+      gap: 7px;
+      padding: 11px 14px;
       border-radius: 12px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13.8px;
       text-align: center;
       cursor: pointer;
       border: none;
-      transition: opacity 0.15s ease, transform 0.15s ease;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
 
     .btn:active {
@@ -335,54 +261,33 @@
       border: 1px solid #f7d5ca;
     }
 
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+    }
+
     .btn-emergency {
       background: #d93829;
       color: #ffffff;
       width: 100%;
-      font-size: 15px;
-      padding: 14px;
+      font-size: 14.5px;
+      padding: 13px;
     }
 
-    /* Test Group Blocks (Khám phá bản thân) */
-    .test-group {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
+    .info-list {
+      list-style: none;
       margin-bottom: 12px;
     }
 
-    .test-group:last-of-type {
-      margin-bottom: 0;
-    }
-
-    .test-group-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--primary-dark);
-      margin-bottom: 3px;
-    }
-
-    .test-group-sub {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-
-    /* Schedule & Privacy Info */
-    .info-list {
-      list-style: none;
-      margin-bottom: 14px;
-    }
-
     .info-list li {
-      font-size: 13.8px;
+      font-size: 13.4px;
       color: var(--text);
-      padding: 8px 10px;
+      padding: 7px 10px;
       background: var(--bg);
       border-radius: 10px;
       border: 1px solid var(--border);
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .info-list li.highlight-location {
@@ -402,13 +307,72 @@
       background: #fffaf2;
       border: 1px solid #f2dfc2;
       border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 13.5px;
+      padding: 11px 13px;
+      font-size: 13px;
       color: #6b4e1e;
-      margin-top: 12px;
+      margin-top: 10px;
     }
 
-    /* Breathing Widget (4-7-8 & Box Breathing 4-4-4-4) */
+    /* =========================================================
+       TẦNG 2: THANH CHUYỂN TAB CHUYÊN ĐỀ (CHỐNG CỒNG KỀNH)
+       ========================================================= */
+    .workspace-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      background: #e6f1ec;
+      padding: 6px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin: 16px 0 12px;
+    }
+
+    @media (max-width: 560px) {
+      .workspace-bar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .ws-tab {
+      border: none;
+      background: transparent;
+      color: var(--primary-dark);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 8px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .ws-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(27, 107, 82, 0.2);
+    }
+
+    .ws-panel {
+      display: none;
+      animation: fadeTab 0.22s ease;
+    }
+
+    .ws-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeTab {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =========================================================
+       CÔNG CỤ HÍT THỞ & THẢ TRÔI MUỘN PHIỀN
+       ========================================================= */
     .breath-widget {
       text-align: center;
       background: linear-gradient(180deg, #eef8f4 0%, #ffffff 100%);
@@ -421,7 +385,7 @@
       background: #e3f1eb;
       padding: 5px;
       border-radius: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .mode-tab {
@@ -431,10 +395,9 @@
       font-family: inherit;
       font-size: 13px;
       font-weight: 600;
-      padding: 9px 10px;
+      padding: 8px 10px;
       border-radius: 10px;
       cursor: pointer;
-      transition: all 0.2s ease;
       line-height: 1.3;
     }
 
@@ -448,7 +411,6 @@
 
     .mode-tab.active {
       background: #ffffff;
-      color: var(--primary-dark);
       box-shadow: 0 3px 10px rgba(27, 107, 82, 0.14);
     }
 
@@ -456,57 +418,36 @@
       display: flex;
       justify-content: center;
       gap: 6px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       flex-wrap: wrap;
     }
 
     .step-chip {
       font-size: 12px;
       font-weight: 600;
-      padding: 5px 11px;
+      padding: 4px 10px;
       border-radius: 999px;
       background: #ffffff;
       color: var(--muted);
       border: 1px solid var(--border);
-      transition: all 0.25s ease;
     }
 
-    .step-chip.active-inhale {
-      background: #1b6b52;
-      color: #ffffff;
-      border-color: #1b6b52;
-    }
-
-    .step-chip.active-hold {
-      background: #2f7d9c;
-      color: #ffffff;
-      border-color: #2f7d9c;
-    }
-
-    .step-chip.active-exhale {
-      background: #d97b54;
-      color: #ffffff;
-      border-color: #d97b54;
-    }
-
-    .step-chip.active-hold2 {
-      background: #6c63a6;
-      color: #ffffff;
-      border-color: #6c63a6;
-    }
+    .step-chip.active-inhale { background: #1b6b52; color: #fff; border-color: #1b6b52; }
+    .step-chip.active-hold { background: #2f7d9c; color: #fff; border-color: #2f7d9c; }
+    .step-chip.active-exhale { background: #d97b54; color: #fff; border-color: #d97b54; }
+    .step-chip.active-hold2 { background: #6c63a6; color: #fff; border-color: #6c63a6; }
 
     .breath-visual-wrap {
-      height: 176px;
+      height: 170px;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin: 6px 0 10px;
+      margin: 4px 0 8px;
     }
 
-    /* Circle for 4-7-8 */
     .breath-circle {
-      width: 102px;
-      height: 102px;
+      width: 98px;
+      height: 98px;
       border-radius: 50%;
       background: radial-gradient(circle, #38a883 0%, var(--primary) 100%);
       color: #ffffff;
@@ -521,14 +462,14 @@
     }
 
     .breath-circle.inhale {
-      transform: scale(1.42);
+      transform: scale(1.4);
       background: radial-gradient(circle, #38a883 0%, #1b6b52 100%);
       box-shadow: 0 0 0 16px rgba(27, 107, 82, 0.16);
       transition: transform 4s ease-out, background 0.5s ease, box-shadow 0.5s ease;
     }
 
     .breath-circle.hold {
-      transform: scale(1.42);
+      transform: scale(1.4);
       background: radial-gradient(circle, #489fc0 0%, #2b6f8a 100%);
       box-shadow: 0 0 0 18px rgba(47, 125, 156, 0.18);
       transition: transform 0.2s linear, background 0.5s ease, box-shadow 0.5s ease;
@@ -541,7 +482,6 @@
       transition: transform 8s ease-in-out, background 0.5s ease, box-shadow 0.5s ease;
     }
 
-    /* Square for Box Breathing (4-4-4-4) */
     .breath-square-container {
       display: none;
       position: relative;
@@ -563,32 +503,13 @@
       align-items: center;
       justify-content: center;
       box-shadow: 0 8px 22px rgba(27, 107, 82, 0.1);
-      transition: border-color 0.35s ease, background-color 0.35s ease, box-shadow 0.35s ease;
+      transition: border-color 0.35s ease, background-color 0.35s ease;
     }
 
-    .breath-square-track.inhale {
-      border-color: #1b6b52;
-      background: #eef9f4;
-      box-shadow: 0 0 0 10px rgba(27, 107, 82, 0.12);
-    }
-
-    .breath-square-track.hold {
-      border-color: #2f7d9c;
-      background: #eef6fa;
-      box-shadow: 0 0 0 10px rgba(47, 125, 156, 0.12);
-    }
-
-    .breath-square-track.exhale {
-      border-color: #d97b54;
-      background: #fdf3ee;
-      box-shadow: 0 0 0 10px rgba(217, 123, 84, 0.12);
-    }
-
-    .breath-square-track.hold2 {
-      border-color: #6c63a6;
-      background: #f3f1fa;
-      box-shadow: 0 0 0 10px rgba(108, 99, 166, 0.12);
-    }
+    .breath-square-track.inhale { border-color: #1b6b52; background: #eef9f4; }
+    .breath-square-track.hold { border-color: #2f7d9c; background: #eef6fa; }
+    .breath-square-track.exhale { border-color: #d97b54; background: #fdf3ee; }
+    .breath-square-track.hold2 { border-color: #6c63a6; background: #f3f1fa; }
 
     .square-dot {
       position: absolute;
@@ -610,7 +531,6 @@
       font-size: 10.5px;
       font-weight: 700;
       color: var(--muted);
-      letter-spacing: 0.2px;
       user-select: none;
     }
 
@@ -619,44 +539,17 @@
     .edge-right { right: -46px; top: 50%; transform: translateY(-50%); }
     .edge-bottom { bottom: -22px; left: 50%; transform: translateX(-50%); }
 
-    .breath-phase {
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .breath-count {
-      font-size: 26px;
-      line-height: 1.15;
-    }
-
-    .square-phase {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--primary-dark);
-    }
-
-    .square-count {
-      font-size: 30px;
-      font-weight: 800;
-      color: var(--primary);
-      line-height: 1.15;
-    }
-
-    .breath-square-track.hold .square-phase,
-    .breath-square-track.hold .square-count { color: #2b6f8a; }
-
-    .breath-square-track.exhale .square-phase,
-    .breath-square-track.exhale .square-count { color: #c96943; }
-
-    .breath-square-track.hold2 .square-phase,
-    .breath-square-track.hold2 .square-count { color: #5b5294; }
+    .breath-phase { font-size: 13px; font-weight: 600; }
+    .breath-count { font-size: 25px; line-height: 1.15; }
+    .square-phase { font-size: 13.5px; font-weight: 700; color: var(--primary-dark); }
+    .square-count { font-size: 28px; font-weight: 800; color: var(--primary); line-height: 1.15; }
 
     .breath-cycle-info {
       font-size: 13px;
       color: var(--primary-dark);
       font-weight: 600;
-      min-height: 22px;
-      margin-bottom: 12px;
+      min-height: 20px;
+      margin-bottom: 10px;
     }
 
     .breath-controls {
@@ -664,44 +557,37 @@
       justify-content: center;
       gap: 10px;
       flex-wrap: wrap;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .breath-audio-legend {
-      font-size: 12.5px;
+      font-size: 12.2px;
       color: var(--muted);
       background: rgba(255, 255, 255, 0.85);
       border: 1px dashed var(--border);
       border-radius: 10px;
       padding: 8px 12px;
       text-align: left;
-      line-height: 1.5;
     }
 
-    /* Worry Release Box */
     .worry-box textarea {
       width: 100%;
-      min-height: 96px;
-      padding: 12px;
+      min-height: 86px;
+      padding: 11px;
       border-radius: 12px;
       border: 1px solid var(--border);
       background: var(--bg);
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13.8px;
       color: var(--text);
       resize: vertical;
       margin-bottom: 10px;
       transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
-    .worry-box textarea:focus {
-      outline: 2px solid var(--primary);
-      background: #ffffff;
-    }
-
     .worry-box textarea.fading {
       opacity: 0;
-      transform: translateY(-10px);
+      transform: translateY(-8px);
     }
 
     .worry-msg {
@@ -714,13 +600,33 @@
       display: none;
     }
 
-    /* Podcast List */
+    /* =========================================================
+       KHO PODCAST TỰ SINH (HỖ TRỢ MỞ RỘNG NHIỀU SỐ GỌN GÀNG)
+       ========================================================= */
+    .podcast-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .podcast-count-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: var(--primary-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
     .podcast-item {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 12px;
+      padding: 11px 12px;
       background: var(--bg);
       border-radius: 12px;
       margin-bottom: 8px;
@@ -733,79 +639,79 @@
 
     .podcast-info strong {
       display: block;
-      font-size: 14px;
+      font-size: 13.8px;
       color: var(--text);
     }
 
     .podcast-info span {
-      font-size: 12.5px;
+      font-size: 12.2px;
       color: var(--muted);
     }
 
     .btn-mini {
-      padding: 8px 12px;
-      font-size: 13px;
+      padding: 7px 12px;
+      font-size: 12.8px;
       border-radius: 10px;
       white-space: nowrap;
     }
 
-    /* Custom Accordion Cẩm nang */
-    .accordion-hint {
-      font-size: 13px;
-      color: var(--muted);
-      margin: -6px 0 12px;
+    .podcast-footer-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: 12px;
     }
 
+    @media (max-width: 480px) {
+      .podcast-footer-actions {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* =========================================================
+       ACCORDION & KHÁM PHÁ BẢN THÂN
+       ========================================================= */
     .accordion-item {
-      background: var(--card);
+      background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      margin-bottom: 10px;
+      border-radius: 12px;
+      margin-bottom: 8px;
       overflow: hidden;
-      box-shadow: 0 3px 10px rgba(27, 107, 82, 0.05);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .accordion-item.open {
-      border-color: var(--primary);
-      box-shadow: 0 6px 18px rgba(27, 107, 82, 0.12);
+    .accordion-item:last-child {
+      margin-bottom: 0;
     }
 
     .accordion-header {
       width: 100%;
-      background: transparent;
+      background: #ffffff;
       border: none;
-      padding: 15px 16px;
+      padding: 12px 14px;
       font-family: inherit;
       font-weight: 600;
-      font-size: 14.5px;
+      font-size: 14px;
       color: var(--primary-dark);
       text-align: left;
       cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-    }
-
-    .accordion-header:hover {
-      background: #f9fcfb;
+      gap: 10px;
     }
 
     .accordion-icon {
-      width: 26px;
-      height: 26px;
+      width: 24px;
+      height: 24px;
       border-radius: 50%;
       background: var(--primary-light);
       color: var(--primary);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
-      line-height: 1;
       flex-shrink: 0;
-      transition: background 0.2s ease, color 0.2s ease;
     }
 
     .accordion-item.open .accordion-icon {
@@ -815,8 +721,8 @@
 
     .accordion-body {
       display: none;
-      padding: 12px 16px 16px;
-      font-size: 14px;
+      padding: 11px 14px 14px;
+      font-size: 13.6px;
       color: var(--muted);
       border-top: 1px solid var(--border);
       background: #fcfefd;
@@ -824,44 +730,51 @@
 
     .accordion-item.open .accordion-body {
       display: block;
-      animation: fadeSlide 0.25s ease;
-    }
-
-    @keyframes fadeSlide {
-      from {
-        opacity: 0;
-        transform: translateY(-4px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
     }
 
     .accordion-body ul {
       padding-left: 18px;
-      margin-top: 6px;
+      margin-top: 5px;
     }
 
     .accordion-body li {
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
-    .accordion-body li:last-child {
+    .test-group {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .test-group:last-child {
       margin-bottom: 0;
     }
 
-    /* Footer */
+    .test-group-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 2px;
+    }
+
+    .test-group-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
     footer {
       text-align: center;
-      font-size: 13px;
+      font-size: 12.8px;
       color: var(--muted);
-      margin-top: 28px;
-      padding-top: 16px;
+      margin-top: 24px;
+      padding-top: 14px;
       border-top: 1px solid var(--border);
     }
 
-    /* Toast Notification */
     .toast {
       position: fixed;
       bottom: 20px;
@@ -869,7 +782,7 @@
       transform: translateX(-50%) translateY(80px);
       background: #1f2d28;
       color: #ffffff;
-      padding: 12px 18px;
+      padding: 11px 18px;
       border-radius: 12px;
       font-size: 13.5px;
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
@@ -891,297 +804,266 @@
   <!-- THANH ĐIỀU HƯỚNG ĐẦU TRANG -->
   <nav class="top-nav" aria-label="Điều hướng nhanh">
     <div class="top-nav-inner">
-      <div class="nav-top-row">
-        <a href="#top" class="nav-brand">
-          <span>🔋 Trạm Sạc 4.0</span>
-          <span class="nav-brand-sub">THPT Đakrông</span>
-        </a>
-        <a href="tel:111" class="nav-sos-btn" title="Tổng đài Quốc gia Bảo vệ Trẻ em 111">
-          🆘 Khẩn cấp 111
-        </a>
-      </div>
-      <div class="nav-links" id="navLinks">
-        <a href="#tam-su" class="nav-pill" data-target="tam-su">💌 Tâm sự</a>
-        <a href="#lich-truc" class="nav-pill" data-target="lich-truc">🕒 Lịch trực</a>
-        <a href="#chua-lanh" class="nav-pill" data-target="chua-lanh">🌿 Thư giãn</a>
-        <a href="#radio-cham" class="nav-pill" data-target="radio-cham">🎙️ Radio Chạm</a>
-        <a href="#cam-nang" class="nav-pill" data-target="cam-nang">📖 Cẩm nang</a>
-        <a href="#kham-pha" class="nav-pill" data-target="kham-pha">🧭 Khám phá</a>
-        <a href="#an-toan" class="nav-pill" data-target="an-toan">🛡️ An toàn</a>
-      </div>
+      <a href="#top" class="nav-brand">
+        <span>🔋 Trạm Sạc 4.0</span>
+        <span class="nav-brand-sub">THPT Đakrông</span>
+      </a>
+      <a href="tel:111" class="nav-sos-btn" title="Tổng đài Quốc gia Bảo vệ Trẻ em 111">
+        🆘 Khẩn cấp 111
+      </a>
     </div>
   </nav>
 
   <div class="container">
 
-    <!-- 1. MẶT TIỀN (HERO) -->
+    <!-- TẦNG 1A: MẶT TIỀN -->
     <header class="hero" id="top">
       <div class="badge">TRƯỜNG THPT ĐAKRÔNG • TỔ TƯ VẤN HỌC ĐƯỜNG</div>
       <h1>🔋 Trạm Sạc Cảm Xúc 4.0</h1>
       <p>Không gian an toàn để bạn dừng lại, hít thở, lắng nghe chính mình và tìm người đồng hành.</p>
-      <div class="trust-box">
-        🔒 <strong>Cam kết 3 KHÔNG:</strong> Không phán xét • Không tự ý tiết lộ cho BGH/GVCN/phụ huynh (trừ tình huống khẩn cấp đe dọa an toàn) • Không bắt buộc ghi tên thật hay làm hồ sơ công khai.
+      <div class="trust-strip">
+        🔒 <strong>Cam kết 3 KHÔNG:</strong> Không phán xét • Không tự ý tiết lộ cho BGH/GVCN/phụ huynh(trừ tình huống khẩn cấp đe dọa an toàn) • Không bắt buộc ghi tên thật hay làm hồ sơ công khai.
       </div>
       <a href="#" class="btn-primary" data-link="khaoSat">
         ✨ Kiểm tra "Pin Cảm Xúc" đầu năm (2 phút)
       </a>
     </header>
 
-    <!-- 2. HÒM THƯ ẨN DANH & KẾT NỐI KÍN ĐÁO -->
-    <div class="section-title" id="tam-su">💌 Trút bầu tâm sự &amp; Kết nối kín đáo</div>
+    <!-- TẦNG 1B: KẾT NỐI KÍN ĐÁO & LỊCH TRỰC (LUÔN DỄ THẤY) -->
     <div class="card">
       <div class="status-pill">
-        <span class="status-dot"></span> Hòm thư được kiểm tra định kỳ mỗi ngày
+        <span class="status-dot"></span> Phòng Tư vấn: Tầng 3 – Khu Hiệu bộ • Trực tuyến 24/7
       </div>
-      <h3>Bạn đang có chuyện khó nói? Hãy chọn cách khiến bạn thấy an tâm nhất!</h3>
-      <p>Dù là vài dòng ẩn danh, một tin nhắn riêng hay buổi trò chuyện 1-1, bạn cứ thoải mái chia sẻ nhé — Cô luôn lắng nghe và tôn trọng mọi cảm xúc của bạn.</p>
+      <h3>💌 Trút bầu tâm sự &amp; Kết nối kín đáo</h3>
+      <p>Gửi thư ẩn danh, nhắn tin riêng hoặc đặt lịch gặp trực tiếp (mở cửa ra chơi sáng &amp; chiều <strong>Thứ 3 &amp; Thứ 6</strong>; các ngày khác theo lịch hẹn).</p>
       <div class="btn-grid">
         <a href="#" class="btn btn-green" data-link="homThuAnDanh">📮 Gửi thư ẩn danh</a>
-        <a href="#" class="btn btn-soft" data-link="nhanTinRieng">💬 Nhắn tin riêng (Messenger)</a>
+        <a href="#" class="btn btn-soft" data-link="nhanTinRieng">💬 Nhắn tin riêng</a>
       </div>
-      <div style="margin-top: 10px;">
+      <div style="margin-top: 8px;">
         <a href="#" class="btn btn-warm" style="width: 100%;" data-link="datLich11">
-          📅 Đặt lịch gặp trực tiếp 1-1 (Chọn giờ &amp; đi cùng bạn thân nếu muốn)
+          📅 Đặt lịch gặp trực tiếp (Cá nhân hoặc Nhóm bạn)
         </a>
       </div>
-      <div class="privacy-note">
-        <strong>💡 Mẹo nhỏ để bạn luôn thoải mái:</strong> Nếu bạn chọn đặt lịch gặp trực tiếp 1-1 qua nút trên, Cô sẽ chủ động mở sẵn cửa phòng đúng giờ hẹn (hoặc sắp xếp khung giờ yên tĩnh phù hợp) để bạn bước vào thật tự nhiên, riêng tư — và đừng ngại rủ thêm một người bạn thân đi cùng nếu bạn muốn nhé!
-      </div>
-    </div>
-
-    <!-- 3. LỊCH TRỰC & THÔNG TIN LIÊN HỆ MINH BẠCH -->
-    <div class="section-title" id="lich-truc">🕒 Lịch trực &amp; Thông tin liên hệ Phòng Tư vấn</div>
-    <div class="card">
-      <h3>Công khai lịch hoạt động – Luôn có người lắng nghe</h3>
-      <ul class="info-list">
-        <li class="highlight-location"><strong>📍 Vị trí Phòng Tư vấn:</strong> <strong>Tầng 3 – Khu Hiệu bộ (ngay cạnh cầu thang)</strong> — không gian yên tĩnh, riêng tư, thuận tiện di chuyển.</li>
-        <li><strong>👩‍🏫 Phụ trách thường trực:</strong> Cô Nguyễn Thị Lê Mộng Linh (Tổ phó thường trực Tổ Tư vấn học đường)</li>
-        <li><strong>🚪 Lịch mở cửa Phòng Tư vấn:</strong> Giờ ra chơi sáng &amp; chiều <strong>Thứ 3 &amp; Thứ 6</strong> hàng tuần. Các ngày Thứ 2, Thứ 4, Thứ 5 và khung giờ hành chính khác: tiếp nhận theo lịch hẹn trước qua mã QR / Zalo.</li>
-        <li><strong>📲 Kênh trực tuyến (Hòm thư / Messenger):</strong> Tiếp nhận 24/7, cam kết đọc và phản hồi trong vòng 24 giờ (ưu tiên xử lý ngay với các ca cần hỗ trợ sớm).</li>
-        <li><strong>🎙️ Phản hồi chung:</strong> Các tâm sự ẩn danh gửi về Hòm thư (nếu bạn đồng ý) sẽ được giải đáp giấu tên trên Kênh Phát thanh "Chạm".</li>
-      </ul>
-      <div class="btn-grid">
+      <div class="btn-grid" style="margin-top: 8px;">
         <a href="#" class="btn btn-soft" data-link="hotlineCo">📞 Gọi / Zalo Cô phụ trách</a>
         <a href="#" class="btn btn-soft" data-link="gopYTramSac">📝 Góp ý cải thiện Phòng Tư vấn</a>
       </div>
+      <div class="privacy-note">
+        <strong>📍 Phụ trách:</strong> Cô Nguyễn Thị Lê Mộng Linh • <strong>🎙️</strong> Thư ẩn danh (nếu đồng ý) sẽ được giải đáp giấu tên trên Radio "Chạm".
+      </div>
     </div>
 
-    <!-- 4. GÓC THƯ GIÃN: THỞ 4-7-8 / THỞ HÌNH VUÔNG & THẢ TRÔI MUỘN PHIỀN -->
-    <div class="section-title" id="chua-lanh">🌿 Góc Thư giãn &amp; Cân bằng cảm xúc</div>
+    <!-- TẦNG 2: THANH CHUYỂN TAB CHUYÊN ĐỀ (CHỈ HIỆN 1 KHU VỰC MỖI LẦN) -->
+    <div class="workspace-bar" role="tablist" aria-label="Khu vực chuyên đề">
+      <button type="button" class="ws-tab active" data-ws="ws-radio" role="tab" aria-selected="true">
+        🎙️ Radio Chạm
+      </button>
+      <button type="button" class="ws-tab" data-ws="ws-relax" role="tab" aria-selected="false">
+        🌿 Thư giãn
+      </button>
+      <button type="button" class="ws-tab" data-ws="ws-guide" role="tab" aria-selected="false">
+        🧭 Cẩm nang &amp; Test
+      </button>
+      <button type="button" class="ws-tab" data-ws="ws-safety" role="tab" aria-selected="false">
+        🛡️ An toàn &amp; Lịch
+      </button>
+    </div>
 
-    <!-- Công cụ hít thở 2 chế độ: 4-7-8 và Hình vuông 4-4-4-4 -->
-    <div class="card breath-widget">
-      <div class="breath-mode-tabs" role="tablist">
-        <button type="button" class="mode-tab active" id="tab478" data-mode="478" role="tab" aria-selected="true">
-          🌙 Thở 4-7-8
-          <span>Hạ nhiệt lo âu, dễ ngủ</span>
-        </button>
-        <button type="button" class="mode-tab" id="tabBox" data-mode="box" role="tab" aria-selected="false">
-          🟦 Thở hình vuông (4-4-4-4)
-          <span>Bình tĩnh, tăng tập trung</span>
-        </button>
+    <!-- TAB 1: KÊNH PHÁT THANH "CHẠM" (MẶC ĐỊNH MỞ + TỰ SINH DANH SÁCH GỌN) -->
+    <section class="ws-panel active" id="ws-radio">
+      <div class="card">
+        <div class="podcast-toolbar">
+          <h3 style="margin: 0;">🎙️ Kênh Phát thanh học đường "Chạm"</h3>
+          <span class="podcast-count-badge" id="podcastCountBadge">3 số nổi bật</span>
+        </div>
+        <p>Nghe lại các số phát sóng giờ ra chơi và chuyên mục giải đáp thư ẩn danh. Khi có nhiều tập, trang tự thu gọn để dễ theo dõi.</p>
+        <div id="podcastListContainer"></div>
+        <div class="podcast-footer-actions">
+          <button type="button" class="btn btn-outline" id="toggleAllPodcastsBtn">
+            ▾ Xem tất cả các số
+          </button>
+          <a href="#" class="btn btn-soft" data-link="playlistYouTube">
+            ▶ Kho đầy đủ trên YouTube
+          </a>
+        </div>
       </div>
+    </section>
 
-      <h3 id="breathTitle">Hạ nhiệt lo âu trong 1 phút (Kỹ thuật thở 4-7-8)</h3>
-      <p id="breathDesc">Khi tim đập nhanh trước giờ thi, đang rất giận hoặc khó ngủ, hãy bấm Bắt đầu, nhắm mắt lại và lắng nghe tiếng chuông dẫn nhịp.</p>
-
-      <div class="breath-steps-bar" id="breathStepsBar"></div>
-
-      <div class="breath-visual-wrap">
-        <!-- Chế độ 1: Vòng tròn 4-7-8 -->
-        <div class="breath-circle" id="breathCircle">
-          <span class="breath-phase" id="breathPhase">Sẵn sàng</span>
-          <span class="breath-count" id="breathCount">4-7-8</span>
+    <!-- TAB 2: THƯ GIÃN & CÂN BẰNG CẢM XÚC -->
+    <section class="ws-panel" id="ws-relax">
+      <div class="card breath-widget">
+        <div class="breath-mode-tabs" role="tablist">
+          <button type="button" class="mode-tab active" id="tab478" data-mode="478" role="tab" aria-selected="true">
+            🌙 Thở 4-7-8
+            <span>Hạ nhiệt lo âu, dễ ngủ</span>
+          </button>
+          <button type="button" class="mode-tab" id="tabBox" data-mode="box" role="tab" aria-selected="false">
+            🟦 Thở hình vuông (4-4-4-4)
+            <span>Bình tĩnh, tăng tập trung</span>
+          </button>
         </div>
 
-        <!-- Chế độ 2: Hình vuông 4-4-4-4 -->
-        <div class="breath-square-container" id="breathSquareWrap">
-          <div class="breath-square-track" id="breathSquareTrack">
-            <span class="square-edge-label edge-left">↑ Hít</span>
-            <span class="square-edge-label edge-top">Giữ →</span>
-            <span class="square-edge-label edge-right">Thở ↓</span>
-            <span class="square-edge-label edge-bottom">← Nghỉ</span>
-            <div class="square-dot" id="squareDot"></div>
-            <span class="square-phase" id="squarePhase">Sẵn sàng</span>
-            <span class="square-count" id="squareCount">4-4-4-4</span>
+        <h3 id="breathTitle">Hạ nhiệt lo âu trong 1 phút (Kỹ thuật thở 4-7-8)</h3>
+        <p id="breathDesc">Khi tim đập nhanh trước giờ thi, đang rất giận hoặc khó ngủ, hãy bấm Bắt đầu, nhắm mắt lại và lắng nghe tiếng chuông dẫn nhịp.</p>
+
+        <div class="breath-steps-bar" id="breathStepsBar"></div>
+
+        <div class="breath-visual-wrap">
+          <div class="breath-circle" id="breathCircle">
+            <span class="breath-phase" id="breathPhase">Sẵn sàng</span>
+            <span class="breath-count" id="breathCount">4-7-8</span>
+          </div>
+
+          <div class="breath-square-container" id="breathSquareWrap">
+            <div class="breath-square-track" id="breathSquareTrack">
+              <span class="square-edge-label edge-left">↑ Hít</span>
+              <span class="square-edge-label edge-top">Giữ →</span>
+              <span class="square-edge-label edge-right">Thở ↓</span>
+              <span class="square-edge-label edge-bottom">← Nghỉ</span>
+              <div class="square-dot" id="squareDot"></div>
+              <span class="square-phase" id="squarePhase">Sẵn sàng</span>
+              <span class="square-count" id="squareCount">4-4-4-4</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="breath-cycle-info" id="breathCycleInfo">
+          Bấm "Bắt đầu hít thở" để chạy lặp liên tục cho đến khi bạn bấm dừng
+        </div>
+
+        <div class="breath-controls">
+          <button type="button" class="btn btn-green" id="breathBtn" style="min-width: 170px;">
+            ▶ Bắt đầu hít thở
+          </button>
+          <button type="button" class="btn btn-soft" id="soundToggleBtn">
+            🔊 Âm thanh: Bật
+          </button>
+        </div>
+
+        <div class="breath-audio-legend" id="breathAudioLegend"></div>
+      </div>
+
+      <div class="card worry-box">
+        <h3>🍃 Góc "Thả trôi muộn phiền" (Chỉ mình bạn thấy)</h3>
+        <p>Gõ hết những điều bực bội hay ấm ức rồi bấm thả trôi. <strong>Nội dung không gửi đi đâu cả</strong> và tự xóa sạch trên thiết bị.</p>
+        <textarea id="worryInput" placeholder="Viết ra hết những gì đang làm bạn nặng lòng lúc này..."></textarea>
+        <button type="button" class="btn btn-warm" id="releaseBtn" style="width: 100%;">
+          🍃 Thả trôi muộn phiền này đi
+        </button>
+        <div class="worry-msg" id="worryMsg"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CẨM NANG BỎ TÚI & KHÁM PHÁ BẢN THÂN -->
+    <section class="ws-panel" id="ws-guide">
+      <div class="card">
+        <h3>📖 Cẩm nang tâm lý số bỏ túi</h3>
+        <p>Chạm vào từng mục để mở nhanh bí kíp ứng xử hàng ngày:</p>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header" aria-expanded="false">
+            <span>1. Quy tắc 5N khi nóng giận hoặc mâu thuẫn</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            Trước khi buông lời làm tổn thương bạn bè hay người thân, hãy đi qua 5 nhịp:
+            <ul>
+              <li><strong>Ngưng:</strong> Dừng lại 5 giây, không phản ứng ngay.</li>
+              <li><strong>Nghe:</strong> Lắng nghe nhịp thở của mình và lời người đối diện.</li>
+              <li><strong>Ngẫm:</strong> Tự hỏi điều gì thực sự làm mình khó chịu?</li>
+              <li><strong>Nghĩ:</strong> Nếu nói ra câu này, chuyện sẽ tốt lên hay tệ đi?</li>
+              <li><strong>Nói:</strong> Nói bằng sự bình tĩnh, rõ ràng và tôn trọng.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header" aria-expanded="false">
+            <span>2. Chiến thuật "Đối tác" khi nói chuyện với bố mẹ</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            Thay vì đối đầu hay im lặng thu mình, hãy thử nói với bố mẹ theo cấu trúc 3 bước:
+            <ul>
+              <li><strong>Bước 1 (Ghi nhận):</strong> "Con biết bố mẹ lo cho tương lai của con..."</li>
+              <li><strong>Bước 2 (Chia sẻ cảm xúc):</strong> "Nhưng dạo này con đang thấy khá áp lực về..."</li>
+              <li><strong>Bước 3 (Đề xuất):</strong> "Con muốn cùng bố mẹ bàn cách để con học/chọn nghề tốt hơn."</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button type="button" class="accordion-header" aria-expanded="false">
+            <span>3. Mẹo ngủ ngon &amp; bớt lệ thuộc điện thoại ban đêm</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-body">
+            <ul>
+              <li>Đặt điện thoại cách giường ít nhất 1 sải tay trước khi ngủ 30 phút.</li>
+              <li>Bật chế độ "Không làm phiền" sau 22h30 để não bộ được nghỉ ngơi thật sự.</li>
+              <li>Nếu khó ngủ, mở thẻ <strong>Thư giãn</strong> và chạy thở 4-7-8 khoảng 4 chu kỳ.</li>
+            </ul>
           </div>
         </div>
       </div>
 
-      <div class="breath-cycle-info" id="breathCycleInfo">
-        Bấm "Bắt đầu hít thở" để chạy lặp liên tục cho đến khi bạn bấm dừng
-      </div>
+      <div class="card">
+        <h3>🧭 Khám phá bản thân &amp; Định hướng nghề nghiệp</h3>
+        <p>Tìm hiểu sở thích, năng lực, tính cách và mục đích sống qua các công cụ trắc nghiệm.</p>
 
-      <div class="breath-controls">
-        <button type="button" class="btn btn-green" id="breathBtn" style="min-width: 175px;">
-          ▶ Bắt đầu hít thở
-        </button>
-        <button type="button" class="btn btn-soft" id="soundToggleBtn">
-          🔊 Âm thanh: Bật
-        </button>
-      </div>
-
-      <div class="breath-audio-legend" id="breathAudioLegend">
-        <strong>🎧 Tín hiệu âm thanh khi nhắm mắt:</strong><br />
-        • <strong>Chuông ngân đi lên:</strong> Hít vào (4 giây) &nbsp;|&nbsp;
-        <strong>Chuông trầm êm:</strong> Giữ hơi (7 giây) &nbsp;|&nbsp;
-        <strong>Chuông ngân đi xuống:</strong> Thở ra (8 giây)<br />
-        • <strong>Tiếng gõ gỗ nhẹ (tíc-tắc):</strong> Đếm từng giây lùi kèm nhạc nền thư giãn dịu nhẹ.
-      </div>
-    </div>
-
-    <!-- Góc viết rồi xóa (100% riêng tư trên thiết bị) -->
-    <div class="card worry-box">
-      <h3>🍃 Góc "Thả trôi muộn phiền" (Chỉ mình bạn thấy)</h3>
-      <p>Có điều gì khiến bạn bực bội, ấm ức nhưng không muốn kể cho ai? Cứ gõ hết vào đây rồi bấm nút thả trôi. <strong>Nội dung không hề gửi đi đâu cả</strong> và sẽ biến mất hoàn toàn.</p>
-      <textarea id="worryInput" placeholder="Viết ra hết những gì đang làm bạn nặng lòng lúc này..."></textarea>
-      <button type="button" class="btn btn-warm" id="releaseBtn" style="width: 100%;">
-        🍃 Thả trôi muộn phiền này đi
-      </button>
-      <div class="worry-msg" id="worryMsg"></div>
-    </div>
-
-    <!-- Kênh Phát thanh học đường "Chạm" -->
-    <div class="card" id="radio-cham">
-      <h3>🎙️ Kênh Phát thanh học đường "Chạm"</h3>
-      <p>Nghe lại các số phát thanh giờ ra chơi và chuyên mục giải đáp thư ẩn danh bất cứ lúc nào.</p>
-      <div class="podcast-item">
-        <div class="podcast-info">
-          <strong>Số 01: Chào Trạm Sạc – Giữ nhịp bình yên trước mùa thi</strong>
-          <span>Thời lượng: ~10 phút • Phát sóng giờ ra chơi</span>
+        <div class="test-group">
+          <div class="test-group-title">🎯 Holland – Sở thích nghề nghiệp</div>
+          <div class="test-group-sub">Chọn 1 trong 2 bản trắc nghiệm</div>
+          <div class="btn-grid">
+            <a href="#" class="btn btn-soft" data-link="testHolland1">🔗 Bản 1 (Sông An)</a>
+            <a href="#" class="btn btn-soft" data-link="testHolland2">🔗 Bản 2 (RightPath)</a>
+          </div>
         </div>
-        <a href="#" class="btn btn-soft btn-mini" data-link="podcast1">🎧 Nghe</a>
-      </div>
-      <div class="podcast-item">
-        <div class="podcast-info">
-          <strong>Số 02: Khi niềm tin rạn vỡ – Làm sao để yêu trong bình yên?</strong>
-          <span>Thời lượng: ~10 phút • Giải đáp Hòm thư ẩn danh</span>
-        </div>
-        <a href="#" class="btn btn-soft btn-mini" data-link="podcast2">🎧 Nghe</a>
-      </div>
-      <div class="podcast-item">
-        <div class="podcast-info">
-          <strong>Số 03: Chưa cần biết hết tương lai – Chỉ cần đừng bỏ rơi chính mình</strong>
-          <span>Thời lượng: ~10 phút • Học tập, hướng nghiệp &amp; chia sẻ • Giải đáp Hòm thư ẩn danh</span>
-        </div>
-        <a href="#" class="btn btn-soft btn-mini" data-link="podcast3">🎧 Nghe</a>
-      </div>
-    </div>
-      
-    <!-- Cẩm nang tâm lý bỏ túi -->
-    <div class="section-title" id="cam-nang">📖 Cẩm nang tâm lý số bỏ túi</div>
-    <p class="accordion-hint">👇 Chạm vào từng mục (hoặc dấu +) để mở xem bí kíp bên trong:</p>
 
-    <div class="accordion-item">
-      <button type="button" class="accordion-header" aria-expanded="false">
-        <span>1. Quy tắc 5N khi nóng giận hoặc mâu thuẫn</span>
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-body">
-        Trước khi buông lời làm tổn thương bạn bè hay người thân, hãy đi qua 5 nhịp:
-        <ul>
-          <li><strong>Ngưng:</strong> Dừng lại 5 giây, không phản ứng ngay.</li>
-          <li><strong>Nghe:</strong> Lắng nghe nhịp thở của mình và lời người đối diện.</li>
-          <li><strong>Ngẫm:</strong> Tự hỏi điều gì thực sự làm mình khó chịu?</li>
-          <li><strong>Nghĩ:</strong> Nếu nói ra câu này, chuyện sẽ tốt lên hay tệ đi?</li>
-          <li><strong>Nói:</strong> Nói bằng sự bình tĩnh, rõ ràng và tôn trọng.</li>
+        <div class="test-group">
+          <div class="test-group-title">🧠 Đa trí tuệ – Năng lực nổi trội</div>
+          <div class="test-group-sub">Chọn 1 trong 2 bản trắc nghiệm</div>
+          <div class="btn-grid">
+            <a href="#" class="btn btn-soft" data-link="testDatritue1">🔗 Bản 1 (Sông An)</a>
+            <a href="#" class="btn btn-soft" data-link="testDatritue2">📊 Bản 2 (Google Sheets)</a>
+          </div>
+        </div>
+
+        <div class="test-group">
+          <div class="test-group-title">🎭 DISC – Tính cách &amp; 🧭 Ikigai – Mục đích sống</div>
+          <div class="test-group-sub">Khám phá phong cách hành xử và điểm giao sự nghiệp</div>
+          <div class="btn-grid">
+            <a href="#" class="btn btn-soft" data-link="testDISC">✨ Trắc nghiệm DISC</a>
+            <a href="#" class="btn btn-soft" data-link="testIkigai">🌸 Khám phá Ikigai</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: AN TOÀN, PHÁP LUẬT & CHI TIẾT LỊCH TRỰC -->
+    <section class="ws-panel" id="ws-safety">
+      <div class="card">
+        <h3>🕒 Chi tiết lịch trực &amp; Hoạt động</h3>
+        <ul class="info-list">
+          <li class="highlight-location"><strong>📍 Vị trí:</strong> <strong>Tầng 3 – Khu Hiệu bộ (ngay cạnh cầu thang)</strong> — không gian yên tĩnh, riêng tư.</li>
+          <li><strong>🚪 Mở cửa trực tiếp:</strong> Giờ ra chơi sáng &amp; chiều <strong>Thứ 3 &amp; Thứ 6</strong> hàng tuần. Các ngày Thứ 2, Thứ 4, Thứ 5 và khung giờ khác: hẹn trước qua Zalo / Form đặt lịch.</li>
+          <li><strong>📲 Kênh trực tuyến:</strong> Tiếp nhận 24/7, phản hồi trong vòng 24 giờ (ưu tiên xử lý sớm với ca khẩn cấp).</li>
         </ul>
       </div>
-    </div>
 
-    <div class="accordion-item">
-      <button type="button" class="accordion-header" aria-expanded="false">
-        <span>2. Chiến thuật "Đối tác" khi nói chuyện với bố mẹ</span>
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-body">
-        Thay vì đối đầu hay im lặng thu mình, hãy thử nói với bố mẹ theo cấu trúc 3 bước:
-        <ul>
-          <li><strong>Bước 1 (Ghi nhận):</strong> "Con biết bố mẹ lo cho tương lai của con..."</li>
-          <li><strong>Bước 2 (Chia sẻ cảm xúc):</strong> "Nhưng dạo này con đang thấy khá áp lực về..."</li>
-          <li><strong>Bước 3 (Đề xuất):</strong> "Con muốn cùng bố mẹ bàn cách để con học/chọn nghề tốt hơn."</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="accordion-item">
-      <button type="button" class="accordion-header" aria-expanded="false">
-        <span>3. Mẹo ngủ ngon &amp; bớt lệ thuộc điện thoại ban đêm</span>
-        <span class="accordion-icon">+</span>
-      </button>
-      <div class="accordion-body">
-        <ul>
-          <li>Đặt điện thoại cách giường ít nhất 1 sải tay trước khi ngủ 30 phút.</li>
-          <li>Bật chế độ "Không làm phiền" sau 22h30 để não bộ được nghỉ ngơi thật sự.</li>
-          <li>Nếu khó ngủ, hãy mở vòng tròn thở 4-7-8 ở trên và làm 4 chu kỳ liên tiếp.</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 5. GÓC KHÁM PHÁ BẢN THÂN & ĐỊNH HƯỚNG NGHỀ NGHIỆP -->
-    <div class="section-title" id="kham-pha">🧭 Khám phá bản thân &amp; Định hướng nghề nghiệp</div>
-    <div class="card">
-      <h3>Hiểu mình – Chọn nghề vững bước tương lai</h3>
-      <p>Khám phá sở thích, năng lực, tính cách và mục đích sống qua 4 bộ công cụ trắc nghiệm khoa học.</p>
-
-      <!-- Holland -->
-      <div class="test-group">
-        <div class="test-group-title">🎯 Holland – Khám phá Sở thích nghề nghiệp</div>
-        <div class="test-group-sub">Bạn thích làm gì? (Chọn 1 trong 2 bản dưới đây)</div>
-        <div class="btn-grid">
-          <a href="#" class="btn btn-soft" data-link="testHolland1">🔗 Bản 1 (Sông An)</a>
-          <a href="#" class="btn btn-soft" data-link="testHolland2">🔗 Bản 2 (RightPath)</a>
+      <div class="card">
+        <h3>🛡️ Pháp luật, An toàn &amp; Hỗ trợ khẩn cấp</h3>
+        <p>Bạn không bao giờ phải đi một mình khi gặp nguy hiểm, bị bắt nạt hoặc cần tìm hiểu quyền và nghĩa vụ học sinh.</p>
+        <div class="btn-grid" style="margin-bottom: 10px;">
+          <a href="#" class="btn btn-warm" data-link="gameKyNang">🎮 Game Ranh giới an toàn</a>
+          <a href="#" class="btn btn-soft" data-link="phapLuat">⚖️ Quyền &amp; Nghĩa vụ HS</a>
         </div>
-      </div>
-
-      <!-- Đa trí tuệ -->
-      <div class="test-group">
-        <div class="test-group-title">🧠 Đa trí tuệ – Khám phá Năng lực</div>
-        <div class="test-group-sub">Bạn giỏi điều gì? (Chọn 1 trong 2 bản dưới đây)</div>
-        <div class="btn-grid">
-          <a href="#" class="btn btn-soft" data-link="testDatritue1">🔗 Bản 1 (Sông An)</a>
-          <a href="#" class="btn btn-soft" data-link="testDatritue2">📊 Bản 2 (Google Sheets)</a>
-        </div>
-      </div>
-
-      <!-- DISC -->
-      <div class="test-group">
-        <div class="test-group-title">🎭 DISC – Khám phá Tính cách</div>
-        <div class="test-group-sub">Bạn hành xử thế nào?</div>
-        <a href="#" class="btn btn-soft" style="width: 100%;" data-link="testDISC">
-          ✨ Làm trắc nghiệm tính cách DISC
+        <a href="tel:111" class="btn btn-emergency">
+          📞 Gọi Tổng đài Quốc gia Bảo vệ Trẻ em: 111 (Miễn phí 24/7)
         </a>
       </div>
-
-      <!-- Ikigai -->
-      <div class="test-group">
-        <div class="test-group-title">🌸 Ikigai – Khám phá Mục đích sống / Điểm giao sự nghiệp</div>
-        <div class="test-group-sub">Giao điểm giữa điều bạn thích, bạn giỏi, thế giới cần và kiếm ra tiền</div>
-        <a href="#" class="btn btn-soft" style="width: 100%;" data-link="testIkigai">
-          🧭 Khám phá Ikigai của bạn
-        </a>
-      </div>
-    </div>
-
-    <!-- 6. PHÁP LUẬT, AN TOÀN & HỖ TRỢ KHẨN CẤP -->
-    <div class="section-title" id="an-toan">🛡️ Pháp luật, An toàn &amp; Hỗ trợ khẩn cấp</div>
-    <div class="card">
-      <h3>Bạn không bao giờ phải đi một mình</h3>
-      <p>Rèn kỹ năng nhận diện ranh giới qua trò chơi tương tác, tra cứu quyền và nghĩa vụ của học sinh, hoặc gọi ngay đường dây nóng khi bạn hay bạn bè gặp nguy hiểm, bị bắt nạt, xâm hại.</p>
-      <div style="margin-bottom: 10px;">
-        <a href="#" class="btn btn-warm" style="width: 100%;" data-link="gameKyNang">
-          🎮 Game tương tác: Ranh giới an toàn &amp; Kỹ năng ứng xử
-        </a>
-      </div>
-      <div style="margin-bottom: 10px;">
-        <a href="#" class="btn btn-soft" style="width: 100%;" data-link="phapLuat">
-          ⚖️ Tìm hiểu Quyền &amp; Nghĩa vụ học sinh
-        </a>
-      </div>
-      <a href="tel:111" class="btn btn-emergency">
-        📞 Gọi Tổng đài Quốc gia Bảo vệ Trẻ em: 111 (Miễn phí 24/7)
-      </a>
-    </div>
+    </section>
 
     <footer>
       <strong>Tổ Tư vấn học đường &amp; Công tác xã hội – Trường THPT Đakrông</strong><br />
@@ -1189,12 +1071,99 @@
     </footer>
   </div>
 
-  <!-- Thông báo nhỏ khi link chưa cập nhật -->
   <div class="toast" id="toast">Nội dung đang được Tổ Tư vấn cập nhật, bạn quay lại sau nhé! 🌿</div>
 
   <script>
     // =========================================================================
-    // KHU VỰC CÀI ĐẶT ĐƯỜNG DẪN (CÔ CHỈ CẦN DÁN LINK VÀO GIỮA DẤU NGOẶC KÉP)
+    // 1. DANH SÁCH PODCAST (CHỈ CẦN THÊM DÒNG MỚI KHI CÓ TẬP MỚI)
+    // =========================================================================
+    const PODCASTS = [
+      {
+        title: "Số 04: Khi áp lực tìm lối thoát – Đừng để game và những cám dỗ điều khiển bạn",
+        meta: "~10 phút • Làm chủ cảm xúc & giữ bản lĩnh",
+        url: "https://youtu.be/kbCjT0OKCbU?si=mYoOWmGQlTZbFGVo" // Dán link YouTube Số 04 vào đây khi có
+      },
+      {
+        title: "Số 03: Chưa cần biết hết tương lai – Chỉ cần đừng bỏ rơi chính mình",
+        meta: "~10 phút • Học tập, hướng nghiệp & chia sẻ",
+        url: "https://youtu.be/838QsQI_Fow?si=W8D5IxbZDHEr5Mj_" // Dán link YouTube Số 03 vào đây khi có
+      },
+      {
+        title: "Số 02: Khi niềm tin rạn vỡ – Làm sao để yêu trong bình yên?",
+        meta: "~10 phút • Giải đáp Hòm thư ẩn danh",
+        url: "https://youtu.be/xuvEsIHKVq8"
+      },
+      {
+        title: "Số 01: Chào Trạm Sạc – Giữ nhịp bình yên trước mùa thi",
+        meta: "~10 phút • Phát sóng giờ ra chơi",
+        url: "https://youtu.be/ZFZKlGwXdcc"
+      }
+    ];
+
+    const PREVIEW_LIMIT = 3; // Mặc định chỉ hiện 3 số mới nhất để trang luôn gọn
+    let showAllPodcasts = false;
+
+    const podcastListContainer = document.getElementById("podcastListContainer");
+    const podcastCountBadge = document.getElementById("podcastCountBadge");
+    const toggleAllPodcastsBtn = document.getElementById("toggleAllPodcastsBtn");
+
+    const toast = document.getElementById("toast");
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    function renderPodcasts() {
+      const visibleItems = showAllPodcasts ? PODCASTS : PODCASTS.slice(0, PREVIEW_LIMIT);
+      podcastCountBadge.textContent = showAllPodcasts
+        ? `Tất cả ${PODCASTS.length} số`
+        : `${visibleItems.length}/${PODCASTS.length} số mới nhất`;
+
+      podcastListContainer.innerHTML = visibleItems.map((ep) => {
+        const hasLink = ep.url && ep.url !== "#";
+        const attrs = hasLink
+          ? `href="${ep.url}" target="_blank" rel="noopener noreferrer"`
+          : `href="#" data-coming-soon="1"`;
+        return `
+          <div class="podcast-item">
+            <div class="podcast-info">
+              <strong>${ep.title}</strong>
+              <span>${ep.meta}</span>
+            </div>
+            <a ${attrs} class="btn btn-soft btn-mini">🎧 Nghe</a>
+          </div>
+        `;
+      }).join("");
+
+      podcastListContainer.querySelectorAll('[data-coming-soon="1"]').forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          showToast("Số phát thanh này đang được hoàn thiện, bạn ghé lại lần sau nhé! 🌿");
+        });
+      });
+
+      if (PODCASTS.length <= PREVIEW_LIMIT) {
+        toggleAllPodcastsBtn.style.display = "none";
+      } else {
+        toggleAllPodcastsBtn.style.display = "flex";
+        toggleAllPodcastsBtn.textContent = showAllPodcasts
+          ? "▴ Thu gọn danh sách"
+          : `▾ Xem tất cả (${PODCASTS.length} số)`;
+      }
+    }
+
+    toggleAllPodcastsBtn.addEventListener("click", () => {
+      showAllPodcasts = !showAllPodcasts;
+      renderPodcasts();
+    });
+
+    renderPodcasts();
+
+    // =========================================================================
+    // 2. CÁC ĐƯỜNG DẪN CHỨC NĂNG KHÁC
     // =========================================================================
     const LINKS = {
       khaoSat: "https://forms.gle/7DVAs7EYxgaxDtsg6",
@@ -1203,9 +1172,7 @@
       datLich11: "https://forms.gle/aU61QCfY6xEYHzwRA",
       hotlineCo: "https://zalo.me/0833994268",
       gopYTramSac: "https://forms.gle/pavU7QWNhit5pVXS9",
-      podcast1: "https://youtu.be/ZFZKlGwXdcc",
-      podcast2: "https://youtu.be/xuvEsIHKVq8",
-      podcast3: "#",
+      playlistYouTube: "https://youtube.com/playlist?list=PLMIde8fMNILw&si=EO0FX7labAf0bUFm", // Dán link Playlist kênh "Chạm" trên YouTube vào đây
       testHolland1: "https://tracnghiem.huongnghiepsongan.com/",
       testHolland2: "https://rightpath.edu.vn/trac-nghiem-ban-than/trac-nghiem-so-thich-holland",
       testDatritue1: "https://tracnghiem.huongnghiepsongan.com/assess/tracnghiem/MIPQVI",
@@ -1215,16 +1182,6 @@
       gameKyNang: "game.html",
       phapLuat: "phap-luat.html"
     };
-
-    // Tự động gắn link vào các nút bấm
-    const toast = document.getElementById("toast");
-    let toastTimer;
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
-    }
 
     document.querySelectorAll("[data-link]").forEach((el) => {
       const key = el.getAttribute("data-link");
@@ -1238,70 +1195,46 @@
       } else {
         el.addEventListener("click", (e) => {
           e.preventDefault();
-          showToast("Kênh này đang được Tổ Tư vấn cập nhật, bạn quay lại sau chút nhé! 🌿");
+          showToast("Mục này đang được Tổ Tư vấn cập nhật, bạn quay lại sau chút nhé! 🌿");
         });
       }
     });
 
     // =========================================================================
-    // THANH ĐIỀU HƯỚNG THÔNG MINH (TỰ SÁNG MỤC ĐANG XEM)
+    // 3. CHUYỂN TAB CHUYÊN ĐỀ (TẦNG 2)
     // =========================================================================
-    const navLinksWrap = document.getElementById("navLinks");
-    const navPills = document.querySelectorAll(".nav-pill");
-    const sectionIds = Array.from(navPills).map((p) => p.getAttribute("data-target"));
+    const wsTabs = document.querySelectorAll(".ws-tab");
+    const wsPanels = document.querySelectorAll(".ws-panel");
 
-    function setActiveNav(id) {
-      navPills.forEach((pill) => {
-        const isMatch = pill.getAttribute("data-target") === id;
-        pill.classList.toggle("active", isMatch);
-        if (isMatch && navLinksWrap) {
-          const offsetLeft = pill.offsetLeft - navLinksWrap.offsetWidth / 2 + pill.offsetWidth / 2;
-          navLinksWrap.scrollTo({ left: offsetLeft, behavior: "smooth" });
-        }
-      });
-    }
-
-    navPills.forEach((pill) => {
-      pill.addEventListener("click", () => {
-        setActiveNav(pill.getAttribute("data-target"));
+    wsTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const targetId = tab.getAttribute("data-ws");
+        wsTabs.forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle("active", active);
+          t.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        wsPanels.forEach((p) => {
+          p.classList.toggle("active", p.id === targetId);
+        });
       });
     });
 
-    window.addEventListener("scroll", () => {
-      const scrollPos = window.scrollY + 130;
-      let currentId = "";
-      for (const id of sectionIds) {
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= scrollPos) {
-          currentId = id;
-        }
-      }
-      if (window.scrollY < 180) {
-        navPills.forEach((p) => p.classList.remove("active"));
-      } else if (currentId) {
-        setActiveNav(currentId);
-      }
-    }, { passive: true });
-
     // =========================================================================
-    // TÍNH NĂNG ĐÓNG/MỞ CẨM NANG TÂM LÝ (ACCORDION – BẤM MỚI MỞ)
+    // 4. ACCORDION CẨM NANG
     // =========================================================================
     const accordionItems = document.querySelectorAll(".accordion-item");
-
     accordionItems.forEach((item) => {
       const header = item.querySelector(".accordion-header");
       const icon = item.querySelector(".accordion-icon");
-
       header.addEventListener("click", () => {
-        const isAlreadyOpen = item.classList.contains("open");
-
+        const isOpen = item.classList.contains("open");
         accordionItems.forEach((other) => {
           other.classList.remove("open");
           other.querySelector(".accordion-header").setAttribute("aria-expanded", "false");
           other.querySelector(".accordion-icon").textContent = "+";
         });
-
-        if (!isAlreadyOpen) {
+        if (!isOpen) {
           item.classList.add("open");
           header.setAttribute("aria-expanded", "true");
           icon.textContent = "−";
@@ -1310,7 +1243,7 @@
     });
 
     // =========================================================================
-    // HỆ THỐNG ÂM THANH THƯ GIÃN (WEB AUDIO API – CHẠY OFFLINE 100%)
+    // 5. HỆ THỐNG ÂM THANH & HÍT THỞ 4-7-8 / HÌNH VUÔNG
     // =========================================================================
     let audioCtx = null;
     let soundEnabled = true;
@@ -1320,35 +1253,27 @@
     function initAudio() {
       if (!audioCtx) {
         const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-        if (AudioContextClass) {
-          audioCtx = new AudioContextClass();
-        }
+        if (AudioContextClass) audioCtx = new AudioContextClass();
       }
-      if (audioCtx && audioCtx.state === "suspended") {
-        audioCtx.resume();
-      }
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
     }
 
     function startAmbientPad() {
       if (!audioCtx || !soundEnabled) return;
       stopAmbientPad();
-
       const now = audioCtx.currentTime;
       ambientMasterGain = audioCtx.createGain();
       ambientMasterGain.gain.setValueAtTime(0.0001, now);
       ambientMasterGain.gain.exponentialRampToValueAtTime(0.11, now + 1.5);
       ambientMasterGain.connect(audioCtx.destination);
 
-      const freqs = [196.0, 246.94, 293.66, 392.0];
-      freqs.forEach((f, idx) => {
+      [196.0, 246.94, 293.66, 392.0].forEach((f, idx) => {
         const osc = audioCtx.createOscillator();
         const filter = audioCtx.createBiquadFilter();
         osc.type = idx % 2 === 0 ? "sine" : "triangle";
         osc.frequency.setValueAtTime(f, now);
-
         filter.type = "lowpass";
         filter.frequency.setValueAtTime(750, now);
-
         osc.connect(filter);
         filter.connect(ambientMasterGain);
         osc.start(now);
@@ -1379,14 +1304,11 @@
       const now = audioCtx.currentTime + startOffset;
       const osc = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
-
       osc.type = "sine";
       osc.frequency.setValueAtTime(freq, now);
-
       gain.gain.setValueAtTime(0.0001, now);
       gain.gain.linearRampToValueAtTime(volume, now + 0.04);
       gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
-
       osc.connect(gain);
       gain.connect(audioCtx.destination);
       osc.start(now);
@@ -1415,43 +1337,31 @@
       const now = audioCtx.currentTime;
       const osc = audioCtx.createOscillator();
       const gain = audioCtx.createGain();
-
-      const freq =
-        phaseCls === "inhale" ? 820 :
-        phaseCls === "hold" ? 620 :
-        phaseCls === "exhale" ? 480 : 410;
+      const freq = phaseCls === "inhale" ? 820 : phaseCls === "hold" ? 620 : phaseCls === "exhale" ? 480 : 410;
       osc.type = "triangle";
       osc.frequency.setValueAtTime(freq, now);
       osc.frequency.exponentialRampToValueAtTime(freq * 0.6, now + 0.08);
-
       gain.gain.setValueAtTime(0.0001, now);
       gain.gain.linearRampToValueAtTime(0.24, now + 0.008);
       gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.11);
-
       osc.connect(gain);
       gain.connect(audioCtx.destination);
       osc.start(now);
       osc.stop(now + 0.12);
     }
 
-    // =========================================================================
-    // TÍNH NĂNG HÍT THỞ 2 CHẾ ĐỘ: 4-7-8 & THỞ HÌNH VUÔNG (4-4-4-4)
-    // =========================================================================
     const breathTitle = document.getElementById("breathTitle");
     const breathDesc = document.getElementById("breathDesc");
     const breathStepsBar = document.getElementById("breathStepsBar");
     const breathAudioLegend = document.getElementById("breathAudioLegend");
-
     const breathCircle = document.getElementById("breathCircle");
     const breathPhase = document.getElementById("breathPhase");
     const breathCount = document.getElementById("breathCount");
-
     const breathSquareWrap = document.getElementById("breathSquareWrap");
     const breathSquareTrack = document.getElementById("breathSquareTrack");
     const squareDot = document.getElementById("squareDot");
     const squarePhase = document.getElementById("squarePhase");
     const squareCount = document.getElementById("squareCount");
-
     const breathCycleInfo = document.getElementById("breathCycleInfo");
     const breathBtn = document.getElementById("breathBtn");
     const soundToggleBtn = document.getElementById("soundToggleBtn");
@@ -1462,11 +1372,7 @@
         title: "Hạ nhiệt lo âu trong 1 phút (Kỹ thuật thở 4-7-8)",
         desc: "Khi tim đập nhanh trước giờ thi, đang rất giận hoặc khó ngủ, hãy bấm Bắt đầu, nhắm mắt lại và lắng nghe tiếng chuông dẫn nhịp.",
         idleCode: "4-7-8",
-        legend: `<strong>🎧 Tín hiệu âm thanh khi nhắm mắt:</strong><br />
-          • <strong>Chuông ngân đi lên:</strong> Hít vào (4 giây) &nbsp;|&nbsp;
-          <strong>Chuông trầm êm:</strong> Giữ hơi (7 giây) &nbsp;|&nbsp;
-          <strong>Chuông ngân đi xuống:</strong> Thở ra (8 giây)<br />
-          • <strong>Tiếng gõ gỗ nhẹ (tíc-tắc):</strong> Đếm từng giây lùi kèm nhạc nền thư giãn dịu nhẹ.`,
+        legend: `<strong>🎧 Tín hiệu âm thanh:</strong> Chuông lên = Hít (4s) • Chuông trầm = Giữ (7s) • Chuông xuống = Thở (8s) • Gõ nhẹ đếm từng giây.`,
         steps: [
           { label: "Hít vào", chipText: "1. Hít vào (4s)", seconds: 4, cls: "inhale", chipCls: "active-inhale" },
           { label: "Giữ hơi", chipText: "2. Giữ hơi (7s)", seconds: 7, cls: "hold", chipCls: "active-hold" },
@@ -1477,12 +1383,7 @@
         title: "Lấy lại bình tĩnh & tập trung (Kỹ thuật thở hình vuông)",
         desc: "Theo dõi chấm sáng chạy dọc 4 cạnh hình vuông (4 giây mỗi cạnh) để nhịp tim ổn định và đầu óc sáng suốt trở lại.",
         idleCode: "4-4-4-4",
-        legend: `<strong>🎧 Tín hiệu âm thanh khi nhắm mắt:</strong><br />
-          • <strong>Chuông đi lên:</strong> Hít vào (4s) &nbsp;|&nbsp;
-          <strong>Chuông êm:</strong> Giữ hơi (4s) &nbsp;|&nbsp;
-          <strong>Chuông đi xuống:</strong> Thở ra (4s) &nbsp;|&nbsp;
-          <strong>Chuông trầm:</strong> Nghỉ (4s)<br />
-          • <strong>Tiếng gõ gỗ nhẹ (tíc-tắc):</strong> Đếm đều 4 giây cho mỗi cạnh hình vuông.`,
+        legend: `<strong>🎧 Tín hiệu âm thanh:</strong> 4 cạnh đều 4 giây (Hít – Giữ – Thở – Nghỉ) kèm tiếng gõ nhẹ đếm nhịp.`,
         steps: [
           { label: "Hít vào", chipText: "1. Hít vào (4s)", seconds: 4, cls: "inhale", chipCls: "active-inhale", dotFrom: [0, 128], dotTo: [0, 0], dotColor: "#1b6b52" },
           { label: "Giữ hơi", chipText: "2. Giữ hơi (4s)", seconds: 4, cls: "hold", chipCls: "active-hold", dotFrom: [0, 0], dotTo: [128, 0], dotColor: "#2f7d9c" },
@@ -1505,7 +1406,6 @@
       breathTitle.textContent = cfg.title;
       breathDesc.textContent = cfg.desc;
       breathAudioLegend.innerHTML = cfg.legend;
-
       breathStepsBar.innerHTML = "";
       stepChipEls = cfg.steps.map((s) => {
         const span = document.createElement("span");
@@ -1514,7 +1414,6 @@
         breathStepsBar.appendChild(span);
         return span;
       });
-
       if (currentMode === "478") {
         breathCircle.style.display = "flex";
         breathSquareWrap.style.display = "none";
@@ -1531,24 +1430,18 @@
         squareDot.style.transform = "translate(0px, 128px)";
         squareDot.style.backgroundColor = "#1b6b52";
       }
-
-      breathCycleInfo.textContent = 'Bấm "Bắt đầu hít thở" để chạy lặp liên tục cho đến khi bạn bấm dừng';
+      breathCycleInfo.textContent = 'Bấm "Bắt đầu hít thở" để chạy lặp cho đến khi bạn bấm dừng';
     }
 
     function clearStepChips() {
-      stepChipEls.forEach((el) => {
-        el.className = "step-chip";
-      });
+      stepChipEls.forEach((el) => { el.className = "step-chip"; });
     }
 
     function renderPhaseStart() {
       const cfg = MODES[currentMode];
       const s = cfg.steps[currentStepIndex];
-
       clearStepChips();
-      if (stepChipEls[currentStepIndex]) {
-        stepChipEls[currentStepIndex].classList.add(s.chipCls);
-      }
+      if (stepChipEls[currentStepIndex]) stepChipEls[currentStepIndex].classList.add(s.chipCls);
 
       if (currentMode === "478") {
         breathCircle.className = "breath-circle " + s.cls;
@@ -1558,7 +1451,6 @@
         breathSquareTrack.className = "breath-square-track " + s.cls;
         squarePhase.textContent = s.label;
         squareCount.textContent = currentSecLeft;
-
         squareDot.style.transition = "none";
         squareDot.style.transform = `translate(${s.dotFrom[0]}px, ${s.dotFrom[1]}px)`;
         squareDot.style.backgroundColor = s.dotColor;
@@ -1566,8 +1458,7 @@
         squareDot.style.transition = `transform ${s.seconds}s linear, background-color 0.3s ease`;
         squareDot.style.transform = `translate(${s.dotTo[0]}px, ${s.dotTo[1]}px)`;
       }
-
-      breathCycleInfo.textContent = `Chu kỳ ${cycleCount} • ${s.label} (${currentSecLeft} giây)`;
+      breathCycleInfo.textContent = `Chu kỳ ${cycleCount} • ${s.label} (${currentSecLeft}s)`;
       playPhaseCue(s.cls);
     }
 
@@ -1575,25 +1466,18 @@
       if (!isBreathing) return;
       const cfg = MODES[currentMode];
       currentSecLeft--;
-
       if (currentSecLeft <= 0) {
         currentStepIndex = (currentStepIndex + 1) % cfg.steps.length;
-        if (currentStepIndex === 0) {
-          cycleCount++;
-        }
+        if (currentStepIndex === 0) cycleCount++;
         currentSecLeft = cfg.steps[currentStepIndex].seconds;
         renderPhaseStart();
       } else {
         const s = cfg.steps[currentStepIndex];
-        if (currentMode === "478") {
-          breathCount.textContent = currentSecLeft;
-        } else {
-          squareCount.textContent = currentSecLeft;
-        }
-        breathCycleInfo.textContent = `Chu kỳ ${cycleCount} • ${s.label} (còn ${currentSecLeft} giây)`;
+        if (currentMode === "478") breathCount.textContent = currentSecLeft;
+        else squareCount.textContent = currentSecLeft;
+        breathCycleInfo.textContent = `Chu kỳ ${cycleCount} • ${s.label} (còn ${currentSecLeft}s)`;
         playSecondTick(s.cls);
       }
-
       breathTimer = setTimeout(tickBreathing, 1000);
     }
 
@@ -1604,18 +1488,14 @@
       currentStepIndex = 0;
       currentSecLeft = cfg.steps[0].seconds;
       cycleCount = 1;
-
       breathBtn.textContent = "⏹ Dừng lại";
       breathBtn.classList.remove("btn-green");
       breathBtn.classList.add("btn-warm");
-
       startAmbientPad();
-
       if (currentMode === "478") {
         breathCircle.className = "breath-circle";
         void breathCircle.offsetWidth;
       }
-
       renderPhaseStart();
       breathTimer = setTimeout(tickBreathing, 1000);
     }
@@ -1625,10 +1505,8 @@
       clearTimeout(breathTimer);
       breathTimer = null;
       stopAmbientPad();
-
       clearStepChips();
       renderModeUI();
-
       breathBtn.textContent = "▶ Bắt đầu hít thở";
       breathBtn.classList.remove("btn-warm");
       breathBtn.classList.add("btn-green");
@@ -1639,7 +1517,6 @@
         const selected = tab.getAttribute("data-mode");
         if (selected === currentMode) return;
         if (isBreathing) stopBreathing();
-
         currentMode = selected;
         modeTabs.forEach((t) => {
           const active = t === tab;
@@ -1651,11 +1528,8 @@
     });
 
     breathBtn.addEventListener("click", () => {
-      if (!isBreathing) {
-        startBreathing();
-      } else {
-        stopBreathing();
-      }
+      if (!isBreathing) startBreathing();
+      else stopBreathing();
     });
 
     soundToggleBtn.addEventListener("click", () => {
@@ -1664,9 +1538,7 @@
         soundToggleBtn.textContent = "🔊 Âm thanh: Bật";
         initAudio();
         playChimeNote(523.25, 0, 0.5, 0.3);
-        if (isBreathing) {
-          startAmbientPad();
-        }
+        if (isBreathing) startAmbientPad();
       } else {
         soundToggleBtn.textContent = "🔇 Âm thanh: Tắt";
         stopAmbientPad();
@@ -1676,12 +1548,11 @@
     renderModeUI();
 
     // =========================================================================
-    // TÍNH NĂNG GÓC "THẢ TRÔI MUỘN PHIỀN" (CHỈ XỬ LÝ TẠI MÁY, KHÔNG LƯU TRỮ)
+    // 6. GÓC THẢ TRÔI MUỘN PHIỀN
     // =========================================================================
     const worryInput = document.getElementById("worryInput");
     const releaseBtn = document.getElementById("releaseBtn");
     const worryMsg = document.getElementById("worryMsg");
-
     const affirmations = [
       "🌿 Muộn phiền đã trôi đi rồi. Hít một hơi thật sâu nhé, bạn đã làm rất tốt hôm nay.",
       "✨ Bạn không cần phải mạnh mẽ mọi lúc. Nghỉ ngơi một chút rồi mình đi tiếp nhé!",
@@ -1698,8 +1569,7 @@
       setTimeout(() => {
         worryInput.value = "";
         worryInput.classList.remove("fading");
-        const msg = affirmations[Math.floor(Math.random() * affirmations.length)];
-        worryMsg.textContent = msg;
+        worryMsg.textContent = affirmations[Math.floor(Math.random() * affirmations.length)];
         worryMsg.style.display = "block";
       }, 600);
     });
